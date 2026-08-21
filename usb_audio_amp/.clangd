@@ -1,0 +1,12 @@
+CompileFlags:
+  Add:
+    - -isystemC:\Users\c'y'k.DESKTOP-PCE8OC8\.eide\tools\gcc_arm\arm-none-eabi\include\newlib-nano
+    - -isystemC:\Users\c'y'k.DESKTOP-PCE8OC8\.eide\tools\gcc_arm\arm-none-eabi\include\c++\15.2.1
+    - -isystemC:\Users\c'y'k.DESKTOP-PCE8OC8\.eide\tools\gcc_arm\arm-none-eabi\include\c++\15.2.1\arm-none-eabi\thumb\v7e-m+fp\hard
+    - -isystemC:\Users\c'y'k.DESKTOP-PCE8OC8\.eide\tools\gcc_arm\arm-none-eabi\include\c++\15.2.1\backward
+    - -isystemC:\Users\c'y'k.DESKTOP-PCE8OC8\.eide\tools\gcc_arm\lib\gcc\arm-none-eabi\15.2.1\include
+    - -isystemC:\Users\c'y'k.DESKTOP-PCE8OC8\.eide\tools\gcc_arm\lib\gcc\arm-none-eabi\15.2.1\include-fixed
+    - -isystemC:\Users\c'y'k.DESKTOP-PCE8OC8\.eide\tools\gcc_arm\arm-none-eabi\include
+  Remove: []
+  CompilationDatabase: ./build/Debug
+  Compiler: C:\Users\c'y'k.DESKTOP-PCE8OC8\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe

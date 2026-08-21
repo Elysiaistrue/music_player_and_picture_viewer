@@ -1,0 +1,1508 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+                              C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o (__aeabi_uldivmod)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o) (__aeabi_ldiv0)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (exit)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o) (__stdio_exit_handler)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o) (_fwalk_sglue)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o) (__sread)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (memset)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o) (_close_r)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o) (errno)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-impure.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o) (_impure_ptr)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o) (_lseek_r)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o) (_read_r)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o) (_write_r)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
+                              C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o (__errno)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (__libc_init_array)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o) (_free_r)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o) (_malloc_r)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o) (__malloc_lock)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o) (_fflush_r)
+C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
+                              C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o) (_sbrk_r)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crti.o
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crti.o
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crti.o
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .data.__dso_handle
+                0x00000000        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text          0x00000000       0x7c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.extab     0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.exidx     0x00000000       0x10 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_line_str
+                0x00000000       0xda C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.attributes
+                0x00000000       0x20 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .text.Error_Handler
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .text._sbrk    0x00000000       0x48 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .bss.__sbrk_heap_end
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .debug_info    0x00000000      0x187 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .debug_abbrev  0x00000000       0xe0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .debug_loclists
+                0x00000000       0x5a C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .debug_aranges
+                0x00000000       0x20 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .debug_rnglists
+                0x00000000       0x13 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .debug_line    0x00000000      0x1f7 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .debug_str     0x00000000      0x20c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .debug_frame   0x00000000       0x28 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text.initialise_monitor_handles
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._getpid  0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._kill    0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._exit    0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._read    0x00000000       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._write   0x00000000       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._close   0x00000000        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._fstat   0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._isatty  0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._lseek   0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._open    0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._wait    0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._unlink  0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._times   0x00000000        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._stat    0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._link    0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._fork    0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text._execve  0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .data.environ  0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .bss.__env     0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .debug_info    0x00000000      0x7b0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .debug_abbrev  0x00000000      0x213 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .debug_loclists
+                0x00000000      0x2cd C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .debug_aranges
+                0x00000000       0xa8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .debug_rnglists
+                0x00000000       0x85 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .debug_line    0x00000000      0x430 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .debug_str     0x00000000      0x3e0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .debug_frame   0x00000000      0x190 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .text.SystemCoreClockUpdate
+                0x00000000       0x70 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .rodata.APBPrescTable
+                0x00000000        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .text.ao_set_volume
+                0x00000000       0x14 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .text.ao_set_rate
+                0x00000000       0x4c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .text.ao_deinit
+                0x00000000       0x70 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .text.ao_free_bytes
+                0x00000000       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .text.ao_is_playing
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_MspInit
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_MspDeInit
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_DeInit
+                0x00000000       0x40 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_GetTickPrio
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_SetTickFreq
+                0x00000000       0x30 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_GetTickFreq
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_Delay
+                0x00000000       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_SuspendTick
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_ResumeTick
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_GetHalVersion
+                0x00000000        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_GetREVID
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_GetDEVID
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_DBGMCU_EnableDBGSleepMode
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_DBGMCU_DisableDBGSleepMode
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_DBGMCU_EnableDBGStopMode
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_DBGMCU_DisableDBGStopMode
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_DBGMCU_EnableDBGStandbyMode
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_DBGMCU_DisableDBGStandbyMode
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_EnableCompensationCell
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_DisableCompensationCell
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_GetUIDw0
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_GetUIDw1
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text.HAL_GetUIDw2
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .text.HAL_RCC_DeInit
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .text.HAL_RCC_MCOConfig
+                0x00000000       0xac C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .text.HAL_RCC_DisableCSS
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .text.HAL_RCC_GetHCLKFreq
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .text.HAL_RCC_GetPCLK1Freq
+                0x00000000       0x20 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .text.HAL_RCC_GetPCLK2Freq
+                0x00000000       0x20 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .text.HAL_RCC_GetOscConfig
+                0x00000000       0x8c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .text.HAL_RCC_GetClockConfig
+                0x00000000       0x40 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .text.HAL_RCCEx_PeriphCLKConfig
+                0x00000000      0x138 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .text.HAL_RCCEx_GetPeriphCLKConfig
+                0x00000000       0x30 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .text.HAL_RCCEx_GetPeriphCLKFreq
+                0x00000000       0x54 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .text.HAL_RCCEx_EnablePLLI2S
+                0x00000000       0x64 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .text.HAL_RCCEx_DisablePLLI2S
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .text.HAL_RCC_DeInit
+                0x00000000      0x124 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .debug_info    0x00000000      0x652 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .debug_abbrev  0x00000000      0x1c8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .debug_loclists
+                0x00000000      0x249 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .debug_aranges
+                0x00000000       0x48 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .debug_rnglists
+                0x00000000       0x3f C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .debug_line    0x00000000      0x77c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .debug_str     0x00000000      0x4ae C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .debug_frame   0x00000000       0xac C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.FLASH_SetErrorCode
+                0x00000000       0x78 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_Program_IT
+                0x00000000       0xd4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_EndOfOperationCallback
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_OperationErrorCallback
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_IRQHandler
+                0x00000000       0xc8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_Unlock
+                0x00000000       0x28 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_Lock
+                0x00000000       0x14 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_OB_Unlock
+                0x00000000       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_OB_Lock
+                0x00000000       0x14 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_OB_Launch
+                0x00000000       0x58 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_GetError
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.FLASH_WaitForLastOperation
+                0x00000000       0x6c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text.HAL_FLASH_Program
+                0x00000000       0xc0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .bss.pFlash    0x00000000       0x20 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .debug_info    0x00000000      0x806 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .debug_abbrev  0x00000000      0x376 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .debug_loclists
+                0x00000000      0x31f C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .debug_aranges
+                0x00000000       0x80 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .debug_rnglists
+                0x00000000       0xc7 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .debug_line    0x00000000      0x9d9 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .debug_str     0x00000000      0x531 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .debug_frame   0x00000000      0x120 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .text.HAL_FLASHEx_OBProgram
+                0x00000000       0xbc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .text.HAL_FLASHEx_OBGetConfig
+                0x00000000       0x44 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .text.FLASH_Erase_Sector
+                0x00000000       0x3c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .text.HAL_FLASHEx_Erase_IT
+                0x00000000       0x78 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .text.FLASH_FlushCaches
+                0x00000000       0x58 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .text.HAL_FLASHEx_Erase
+                0x00000000       0xc4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .debug_info    0x00000000      0x8b1 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .debug_abbrev  0x00000000      0x323 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .debug_loclists
+                0x00000000      0x2d4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .debug_aranges
+                0x00000000       0x48 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .debug_rnglists
+                0x00000000       0xab C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .debug_line    0x00000000      0x719 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .debug_str     0x00000000      0x581 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .debug_frame   0x00000000       0x98 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+ .debug_info    0x00000000       0x71 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+ .debug_abbrev  0x00000000       0x2c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+ .debug_aranges
+                0x00000000       0x18 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+ .debug_line    0x00000000       0x7b C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+ .debug_str     0x00000000      0x1a1 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .text.HAL_GPIO_DeInit
+                0x00000000      0x148 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .text.HAL_GPIO_ReadPin
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .text.HAL_GPIO_TogglePin
+                0x00000000       0x14 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .text.HAL_GPIO_LockPin
+                0x00000000       0x2c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .text.HAL_GPIO_EXTI_Callback
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .text.HAL_GPIO_EXTI_IRQHandler
+                0x00000000       0x18 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_DeInit
+                0x00000000       0x18 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_EnableBkUpAccess
+                0x00000000       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_DisableBkUpAccess
+                0x00000000       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_ConfigPVD
+                0x00000000       0x78 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_EnablePVD
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_DisablePVD
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_EnableWakeUpPin
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_DisableWakeUpPin
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_EnterSLEEPMode
+                0x00000000       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_EnterSTOPMode
+                0x00000000       0x44 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_EnterSTANDBYMode
+                0x00000000       0x20 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_PVDCallback
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_PVD_IRQHandler
+                0x00000000       0x20 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_EnableSleepOnExit
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_DisableSleepOnExit
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_EnableSEVOnPend
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text.HAL_PWR_DisableSEVOnPend
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .debug_info    0x00000000      0x706 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .debug_abbrev  0x00000000      0x1a4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .debug_loclists
+                0x00000000       0x29 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .debug_aranges
+                0x00000000       0xa0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .debug_rnglists
+                0x00000000       0x73 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .debug_line    0x00000000      0x4b1 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .debug_str     0x00000000      0x528 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .debug_frame   0x00000000      0x144 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .text.HAL_PWREx_EnableBkUpReg
+                0x00000000       0x38 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .text.HAL_PWREx_DisableBkUpReg
+                0x00000000       0x38 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .text.HAL_PWREx_EnableFlashPowerDown
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .text.HAL_PWREx_DisableFlashPowerDown
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .text.HAL_PWREx_GetVoltageRange
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .text.HAL_PWREx_ControlVoltageScaling
+                0x00000000       0x64 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .debug_info    0x00000000      0x3e5 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .debug_abbrev  0x00000000      0x19c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .debug_loclists
+                0x00000000       0x7d C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .debug_aranges
+                0x00000000       0x48 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .debug_rnglists
+                0x00000000       0x4c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .debug_line    0x00000000      0x37b C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .debug_str     0x00000000      0x3d9 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .debug_frame   0x00000000       0xa0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_NVIC_EnableIRQ
+                0x00000000       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_NVIC_DisableIRQ
+                0x00000000       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_NVIC_SystemReset
+                0x00000000       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_MPU_Disable
+                0x00000000       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_MPU_Enable
+                0x00000000       0x20 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_MPU_EnableRegion
+                0x00000000       0x18 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_MPU_DisableRegion
+                0x00000000       0x18 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_MPU_ConfigRegion
+                0x00000000       0x60 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_CORTEX_ClearEvent
+                0x00000000        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_NVIC_GetPriorityGrouping
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_NVIC_GetPriority
+                0x00000000       0x68 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_NVIC_SetPendingIRQ
+                0x00000000       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_NVIC_GetPendingIRQ
+                0x00000000       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_NVIC_ClearPendingIRQ
+                0x00000000       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_NVIC_GetActive
+                0x00000000       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_SYSTICK_CLKSourceConfig
+                0x00000000       0x18 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_SYSTICK_Callback
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text.HAL_SYSTICK_IRQHandler
+                0x00000000        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_Init
+                0x00000000      0x128 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_DeInit
+                0x00000000       0x8c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_Start
+                0x00000000       0x64 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_Start_IT
+                0x00000000       0x90 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_Abort
+                0x00000000       0x94 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_Abort_IT
+                0x00000000       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_PollForTransfer
+                0x00000000      0x12c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_IRQHandler
+                0x00000000      0x1d8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_RegisterCallback
+                0x00000000       0x54 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_UnRegisterCallback
+                0x00000000       0x70 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_GetState
+                0x00000000        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text.HAL_DMA_GetError
+                0x00000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .rodata.flagBitshiftOffset.0
+                0x00000000        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .debug_info    0x00000000      0xafd C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .debug_abbrev  0x00000000      0x323 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .debug_loclists
+                0x00000000      0x761 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .debug_aranges
+                0x00000000       0x78 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .debug_rnglists
+                0x00000000       0x97 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .debug_line    0x00000000      0xedd C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .debug_str     0x00000000      0x75d C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .debug_frame   0x00000000      0x150 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .text.HAL_DMAEx_MultiBufferStart
+                0x00000000       0x80 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .text.HAL_DMAEx_MultiBufferStart_IT
+                0x00000000      0x394 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .text.HAL_DMAEx_ChangeMemory
+                0x00000000       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .debug_info    0x00000000      0x586 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .debug_abbrev  0x00000000      0x1bd C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .debug_loclists
+                0x00000000      0x678 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .debug_aranges
+                0x00000000       0x30 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .debug_rnglists
+                0x00000000       0x38 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .debug_line    0x00000000      0x873 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .debug_str     0x00000000      0x530 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .debug_frame   0x00000000       0x50 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+ .text          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .text.HAL_EXTI_SetConfigLine
+                0x00000000       0xb4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .text.HAL_EXTI_GetConfigLine
+                0x00000000       0xa4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .text.HAL_EXTI_ClearConfigLine
+                0x00000000       0x6c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .text.HAL_EXTI_RegisterCallback
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .text.HAL_EXTI_GetHandle
+                0x00000000        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .text.HAL_EXTI_IRQHandler
+                0x00000000       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .text.HAL_EXTI_GetPending
+                0x00000000       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .text.HAL_EXTI_ClearPending
+                0x00000000       0x14 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .text.HAL_EXTI_GenerateSWI
+                0x00000000       0x14 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .debug_info    0x00000000      0x571 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .debug_abbrev  0x00000000      0x1f7 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .debug_loclists
+                0x00000000      0x369 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .debug_aranges
+                0x00000000       0x60 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .debug_rnglists
+                0x00000000       0x45 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .debug_line    0x00000000      0x5dc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .debug_str     0x00000000      0x3c8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .comment       0x00000000       0x46 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .debug_frame   0x00000000       0xc4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .ARM.attributes
+                0x00000000       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+ .text          0x00000000       0x14 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+ .data          0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+ .bss           0x00000000        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .ARM.extab.text.__udivmoddi4
+                0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
+ .text.exit     0x00000000       0x24 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
+ .debug_frame   0x00000000       0x28 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-exit.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.std      0x00000000       0x6c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x18 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x40 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x18 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x18 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000       0x40 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000        0xc C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000        0xc C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xa4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x30 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x1c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x1c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .bss.__sf      0x00000000      0x138 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .bss.__stdio_exit_handler
+                0x00000000        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00000000      0x144 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0x3a C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x22 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x38 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x26 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0x8 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x88 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x20 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xbc C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
+ .bss.errno     0x00000000        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x38 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-impure.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-impure.o)
+ .data._impure_ptr
+                0x00000000        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-impure.o)
+ .data._impure_data
+                0x00000000       0x4c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-impure.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x24 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x24 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x24 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
+ .text.__errno  0x00000000        0xc C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
+ .debug_frame   0x00000000       0x20 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x2 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x2 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x2 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x2 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x2 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x00000000        0x2 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x2 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x00000000        0x2 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .debug_frame   0x00000000       0xb0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
+ .text._free_r  0x00000000       0x98 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x38 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+ .text.sbrk_aligned
+                0x00000000       0x44 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000       0xf8 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_sbrk_start
+                0x00000000        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_free_list
+                0x00000000        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x50 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000        0xc C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000        0xc C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000      0x100 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x50 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x28 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x5c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x20 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .eh_frame      0x00000000        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .text          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtn.o
+ .data          0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtn.o
+ .bss           0x00000000        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x20000000         0x00020000         xrw
+CCMRAM           0x10000000         0x00010000         xrw
+FLASH            0x08000000         0x00080000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crti.o
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cc3D8A6V.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cceZ9siH.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjuDUqN.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccjtcy0P.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccedzoYS.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccdRtyU6.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRmlDD6.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqvoiHQ.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTuEhVO.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccFdFQr1.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccVdVebr.o
+LOAD C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+START GROUP
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a
+END GROUP
+START GROUP
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a
+END GROUP
+START GROUP
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a
+END GROUP
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtend.o
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtn.o
+                0x20020000                        _estack = 0x20020000
+                0x00000200                        _Min_Heap_Size = 0x200
+                0x00006000                        _Min_Stack_Size = 0x6000
+
+.isr_vector     0x08000000      0x188
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x188 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+                0x08000000                g_pfnVectors
+                0x08000188                        . = ALIGN (0x4)
+
+.text           0x08000188     0x1928
+                0x08000188                        . = ALIGN (0x4)
+ *(.text)
+ .text          0x08000188       0x30 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+                0x08000188                __aeabi_uldivmod
+ .text          0x080001b8        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+                0x080001b8                __aeabi_idiv0
+                0x080001b8                __aeabi_ldiv0
+ *(.text*)
+ .text.deregister_tm_clones
+                0x080001bc       0x1c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.register_tm_clones
+                0x080001d8       0x24 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.__do_global_dtors_aux
+                0x080001fc       0x28 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.frame_dummy
+                0x08000224       0x24 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text.user_main
+                0x08000248       0x14 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+                0x08000248                user_main
+ .text.SystemClock_Config
+                0x0800025c       0xa8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+                0x0800025c                SystemClock_Config
+ .text.MX_GPIO_Init
+                0x08000304      0x1b8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+                0x08000304                MX_GPIO_Init
+ .text.startup.main
+                0x080004bc       0x3c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+                0x080004bc                main
+ .text.NMI_Handler
+                0x080004f8        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                0x080004f8                NMI_Handler
+ .text.HardFault_Handler
+                0x08000500        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                0x08000500                HardFault_Handler
+ .text.MemManage_Handler
+                0x08000504        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                0x08000504                MemManage_Handler
+ .text.BusFault_Handler
+                0x08000508        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                0x08000508                BusFault_Handler
+ .text.UsageFault_Handler
+                0x0800050c        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                0x0800050c                UsageFault_Handler
+ .text.SVC_Handler
+                0x08000510        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                0x08000510                SVC_Handler
+ .text.DebugMon_Handler
+                0x08000514        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                0x08000514                DebugMon_Handler
+ .text.PendSV_Handler
+                0x08000518        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                0x08000518                PendSV_Handler
+ .text.SysTick_Handler
+                0x0800051c        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                0x0800051c                SysTick_Handler
+ .text.HAL_MspInit
+                0x08000520       0x38 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+                0x08000520                HAL_MspInit
+ .text.SystemInit
+                0x08000558       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+                0x08000558                SystemInit
+ .text.dac_dma_fill
+                0x08000574       0xec C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .text.DMA1_Stream5_IRQHandler
+                0x08000660       0x60 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+                0x08000660                DMA1_Stream5_IRQHandler
+ .text.TIM6_DAC_IRQHandler
+                0x080006c0       0x14 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+                0x080006c0                TIM6_DAC_IRQHandler
+ .text.ao_init  0x080006d4      0x190 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+                0x080006d4                ao_init
+ .text.ao_write_pcm
+                0x08000864       0x6c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+                0x08000864                ao_write_pcm
+ .text.OTG_FS_IRQHandler
+                0x080008d0      0x414 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+                0x080008d0                OTG_FS_IRQHandler
+ .text.usb_audio_init
+                0x08000ce4       0xa8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+                0x08000ce4                usb_audio_init
+ .text.usb_audio_poll
+                0x08000d8c       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+                0x08000d8c                usb_audio_poll
+ .text.HAL_InitTick
+                0x08000dc0       0x50 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+                0x08000dc0                HAL_InitTick
+ .text.HAL_Init
+                0x08000e10       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+                0x08000e10                HAL_Init
+ .text.HAL_IncTick
+                0x08000e44       0x18 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+                0x08000e44                HAL_IncTick
+ .text.HAL_GetTick
+                0x08000e5c        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+                0x08000e5c                HAL_GetTick
+ .text.HAL_RCC_OscConfig
+                0x08000e68      0x3d4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+                0x08000e68                HAL_RCC_OscConfig
+ .text.HAL_RCC_EnableCSS
+                0x0800123c        0xc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+                0x0800123c                HAL_RCC_EnableCSS
+ .text.HAL_RCC_GetSysClockFreq
+                0x08001248       0x68 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+                0x08001248                HAL_RCC_GetSysClockFreq
+ .text.HAL_RCC_ClockConfig
+                0x080012b0      0x134 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+                0x080012b0                HAL_RCC_ClockConfig
+ .text.HAL_RCC_CSSCallback
+                0x080013e4        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+                0x080013e4                HAL_RCC_CSSCallback
+ .text.HAL_RCC_NMI_IRQHandler
+                0x080013e8       0x1c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+                0x080013e8                HAL_RCC_NMI_IRQHandler
+ .text.HAL_GPIO_Init
+                0x08001404      0x20c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+                0x08001404                HAL_GPIO_Init
+ .text.HAL_GPIO_WritePin
+                0x08001610        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+                0x08001610                HAL_GPIO_WritePin
+ .text.HAL_NVIC_SetPriorityGrouping
+                0x08001618       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+                0x08001618                HAL_NVIC_SetPriorityGrouping
+ .text.HAL_NVIC_SetPriority
+                0x0800163c       0x64 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+                0x0800163c                HAL_NVIC_SetPriority
+ .text.HAL_SYSTICK_Config
+                0x080016a0       0x2c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+                0x080016a0                HAL_SYSTICK_Config
+ .text.Reset_Handler
+                0x080016cc       0x50 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+                0x080016cc                Reset_Handler
+ .text.Default_Handler
+                0x0800171c        0x2 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+                0x0800171c                RTC_Alarm_IRQHandler
+                0x0800171c                HASH_RNG_IRQHandler
+                0x0800171c                EXTI2_IRQHandler
+                0x0800171c                TIM8_CC_IRQHandler
+                0x0800171c                TIM1_CC_IRQHandler
+                0x0800171c                DMA2_Stream5_IRQHandler
+                0x0800171c                PVD_IRQHandler
+                0x0800171c                SDIO_IRQHandler
+                0x0800171c                TAMP_STAMP_IRQHandler
+                0x0800171c                CAN2_RX1_IRQHandler
+                0x0800171c                EXTI3_IRQHandler
+                0x0800171c                TIM8_TRG_COM_TIM14_IRQHandler
+                0x0800171c                TIM1_UP_TIM10_IRQHandler
+                0x0800171c                TIM8_UP_TIM13_IRQHandler
+                0x0800171c                I2C3_ER_IRQHandler
+                0x0800171c                EXTI0_IRQHandler
+                0x0800171c                I2C2_EV_IRQHandler
+                0x0800171c                DMA1_Stream2_IRQHandler
+                0x0800171c                CAN1_RX0_IRQHandler
+                0x0800171c                FPU_IRQHandler
+                0x0800171c                OTG_HS_WKUP_IRQHandler
+                0x0800171c                CAN2_SCE_IRQHandler
+                0x0800171c                DMA2_Stream2_IRQHandler
+                0x0800171c                SPI1_IRQHandler
+                0x0800171c                TIM1_BRK_TIM9_IRQHandler
+                0x0800171c                DCMI_IRQHandler
+                0x0800171c                CAN2_RX0_IRQHandler
+                0x0800171c                DMA2_Stream3_IRQHandler
+                0x0800171c                USART6_IRQHandler
+                0x0800171c                USART3_IRQHandler
+                0x0800171c                CAN1_RX1_IRQHandler
+                0x0800171c                UART5_IRQHandler
+                0x0800171c                DMA2_Stream0_IRQHandler
+                0x0800171c                TIM4_IRQHandler
+                0x0800171c                I2C1_EV_IRQHandler
+                0x0800171c                DMA1_Stream6_IRQHandler
+                0x0800171c                DMA1_Stream1_IRQHandler
+                0x0800171c                UART4_IRQHandler
+                0x0800171c                TIM3_IRQHandler
+                0x0800171c                RCC_IRQHandler
+                0x0800171c                TIM8_BRK_TIM12_IRQHandler
+                0x0800171c                Default_Handler
+                0x0800171c                EXTI15_10_IRQHandler
+                0x0800171c                ADC_IRQHandler
+                0x0800171c                DMA1_Stream7_IRQHandler
+                0x0800171c                TIM7_IRQHandler
+                0x0800171c                CAN2_TX_IRQHandler
+                0x0800171c                TIM5_IRQHandler
+                0x0800171c                DMA2_Stream7_IRQHandler
+                0x0800171c                I2C3_EV_IRQHandler
+                0x0800171c                EXTI9_5_IRQHandler
+                0x0800171c                RTC_WKUP_IRQHandler
+                0x0800171c                ETH_WKUP_IRQHandler
+                0x0800171c                SPI2_IRQHandler
+                0x0800171c                OTG_HS_EP1_IN_IRQHandler
+                0x0800171c                DMA1_Stream0_IRQHandler
+                0x0800171c                CAN1_TX_IRQHandler
+                0x0800171c                EXTI4_IRQHandler
+                0x0800171c                FSMC_IRQHandler
+                0x0800171c                ETH_IRQHandler
+                0x0800171c                OTG_HS_EP1_OUT_IRQHandler
+                0x0800171c                WWDG_IRQHandler
+                0x0800171c                TIM2_IRQHandler
+                0x0800171c                OTG_FS_WKUP_IRQHandler
+                0x0800171c                TIM1_TRG_COM_TIM11_IRQHandler
+                0x0800171c                OTG_HS_IRQHandler
+                0x0800171c                EXTI1_IRQHandler
+                0x0800171c                USART2_IRQHandler
+                0x0800171c                I2C2_ER_IRQHandler
+                0x0800171c                DMA2_Stream1_IRQHandler
+                0x0800171c                CAN1_SCE_IRQHandler
+                0x0800171c                FLASH_IRQHandler
+                0x0800171c                DMA2_Stream4_IRQHandler
+                0x0800171c                USART1_IRQHandler
+                0x0800171c                SPI3_IRQHandler
+                0x0800171c                DMA1_Stream4_IRQHandler
+                0x0800171c                I2C1_ER_IRQHandler
+                0x0800171c                DMA2_Stream6_IRQHandler
+                0x0800171c                DMA1_Stream3_IRQHandler
+ *fill*         0x0800171e        0x2 
+ .text.__udivmoddi4
+                0x08001720      0x320 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x08001720                __udivmoddi4
+ .text.memset   0x08001a40       0x10 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x08001a40                memset
+ .text.__libc_init_array
+                0x08001a50       0x48 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x08001a50                __libc_init_array
+ *(.glue_7)
+ .glue_7        0x08001a98        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x08001a98        0x0 linker stubs
+ *(.eh_frame)
+ .eh_frame      0x08001a98        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(.init)
+ .init          0x08001a98        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crti.o
+                0x08001a98                _init
+ .init          0x08001a9c        0x8 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtn.o
+ *(.fini)
+ .fini          0x08001aa4        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crti.o
+                0x08001aa4                _fini
+ .fini          0x08001aa8        0x8 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtn.o
+                0x08001ab0                        . = ALIGN (0x4)
+                0x08001ab0                        _etext = .
+
+.vfp11_veneer   0x08001ab0        0x0
+ .vfp11_veneer  0x08001ab0        0x0 linker stubs
+
+.v4_bx          0x08001ab0        0x0
+ .v4_bx         0x08001ab0        0x0 linker stubs
+
+.iplt           0x08001ab0        0x0
+ .iplt          0x08001ab0        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.rodata         0x08001ab0       0x24
+                0x08001ab0                        . = ALIGN (0x4)
+ *(.rodata)
+ .rodata        0x08001ab0       0x12 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ *(.rodata*)
+ *fill*         0x08001ac2        0x2 
+ .rodata.AHBPrescTable
+                0x08001ac4       0x10 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+                0x08001ac4                AHBPrescTable
+                0x08001ad4                        . = ALIGN (0x4)
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM            0x08001ad4        0x8
+                0x08001ad4                        __exidx_start = .
+ *(.ARM.exidx*)
+ .ARM.exidx.text.__udivmoddi4
+                0x08001ad4        0x8 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x08001adc                        __exidx_end = .
+
+.rel.dyn        0x08001adc        0x0
+ .rel.iplt      0x08001adc        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.preinit_array  0x08001adc        0x0
+                0x08001adc                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x08001adc                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x08001adc        0x4
+                0x08001adc                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+ .init_array    0x08001adc        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x08001ae0                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x08001ae0        0x4
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x08001ae0        0x4 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x08001ae4                        _sidata = LOADADDR (.data)
+
+.data           0x20000000       0x10 load address 0x08001ae4
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+ .data.SystemCoreClock
+                0x20000000        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+                0x20000000                SystemCoreClock
+ .data.g_volume
+                0x20000004        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .data.last_addr.0
+                0x20000008        0x1 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .data.uwTickFreq
+                0x20000009        0x1 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+                0x20000009                uwTickFreq
+ *fill*         0x2000000a        0x2 
+ .data.uwTickPrio
+                0x2000000c        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+                0x2000000c                uwTickPrio
+                0x20000010                        . = ALIGN (0x4)
+                0x20000010                        _edata = .
+                0x08001af4                        _siccmram = LOADADDR (.ccmram)
+
+.tm_clone_table
+                0x20000010        0x0 load address 0x08001af4
+ .tm_clone_table
+                0x20000010        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .tm_clone_table
+                0x20000010        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtend.o
+
+.igot.plt       0x20000010        0x0 load address 0x08001af4
+ .igot.plt      0x20000010        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.ccmram         0x10000000    0x10000 load address 0x08001af4
+                0x10000000                        . = ALIGN (0x4)
+                0x10000000                        _sccmram = .
+ *(.ccmram)
+ .ccmram        0x10000000    0x10000 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ *(.ccmram*)
+                0x10010000                        . = ALIGN (0x4)
+                0x10010000                        _eccmram = .
+                0x10010000                        . = ALIGN (0x4)
+
+.bss            0x20000010      0x9b8
+                0x20000010                        _sbss = .
+                0x20000010                        __bss_start__ = _sbss
+ *(.bss)
+ *(.bss*)
+ .bss.completed.1
+                0x20000010        0x1 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *fill*         0x20000011        0x3 
+ .bss.object.0  0x20000014       0x18 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .bss.g_dac_buf
+                0x2000002c      0x800 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .bss.g_playing
+                0x2000082c        0x1 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ *fill*         0x2000082d        0x1 
+ .bss.g_wr      0x2000082e        0x2 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .bss.g_rd      0x20000830        0x2 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ *fill*         0x20000832        0x2 
+ .bss.rb.1      0x20000834       0xc0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .bss.s_data_bytes
+                0x200008f4        0x2 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ *fill*         0x200008f6        0x2 
+ .bss.s_setup_buf
+                0x200008f8        0x8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .bss.s_cfg_buf
+                0x20000900       0x80 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .bss.s_ep0_tx  0x20000980       0x40 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .bss.g_ep1_enabled
+                0x200009c0        0x1 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .bss.g_addr    0x200009c1        0x1 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ *fill*         0x200009c2        0x2 
+ .bss.uwTick    0x200009c4        0x4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+                0x200009c4                uwTick
+ *(COMMON)
+                0x200009c8                        . = ALIGN (0x4)
+                0x200009c8                        _ebss = .
+                0x200009c8                        __bss_end__ = _ebss
+
+._user_heap_stack
+                0x200009c8     0x6200
+                0x200009c8                        . = ALIGN (0x8)
+                [!provide]                        PROVIDE (end = .)
+                0x200009c8                        PROVIDE (_end = .)
+                0x20000bc8                        . = (. + _Min_Heap_Size)
+ *fill*         0x200009c8      0x200 
+                0x20006bc8                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000bc8     0x6000 
+                0x20006bc8                        . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x00000000       0x30
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x22 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crti.o
+ .ARM.attributes
+                0x00000022       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .ARM.attributes
+                0x00000056       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+ .ARM.attributes
+                0x0000008a       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .ARM.attributes
+                0x000000be       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+ .ARM.attributes
+                0x000000f2       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+ .ARM.attributes
+                0x00000126       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .ARM.attributes
+                0x0000015a       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .ARM.attributes
+                0x0000018e       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .ARM.attributes
+                0x000001c2       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .ARM.attributes
+                0x000001f6       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .ARM.attributes
+                0x0000022a       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .ARM.attributes
+                0x0000025e       0x34 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .ARM.attributes
+                0x00000292       0x21 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+ .ARM.attributes
+                0x000002b3       0x22 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x000002d5       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x00000309       0x22 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x0000032b       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x0000035f       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x00000393       0x34 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .ARM.attributes
+                0x000003c7       0x22 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard/crtn.o
+OUTPUT(usb_audio_amp/build/usb/usb_audio.elf elf32-littlearm)
+LOAD linker stubs
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc.a
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
+LOAD C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a
+
+.debug_info     0x00000000     0x66d1
+ .debug_info    0x00000000       0xf0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+ .debug_info    0x000000f0      0xa15 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .debug_info    0x00000b05      0x12a C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+ .debug_info    0x00000c2f      0x266 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+ .debug_info    0x00000e95      0x52c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .debug_info    0x000013c1     0x1247 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .debug_info    0x00002608     0x1475 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .debug_info    0x00003a7d      0xa1e C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .debug_info    0x0000449b      0xada C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .debug_info    0x00004f75      0x70d C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .debug_info    0x00005682     0x101f C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .debug_info    0x000066a1       0x30 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+
+.debug_abbrev   0x00000000     0x1a10
+ .debug_abbrev  0x00000000       0xa6 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+ .debug_abbrev  0x000000a6      0x264 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .debug_abbrev  0x0000030a       0xd8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+ .debug_abbrev  0x000003e2       0xda C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+ .debug_abbrev  0x000004bc      0x124 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .debug_abbrev  0x000005e0      0x44a C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .debug_abbrev  0x00000a2a      0x45b C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .debug_abbrev  0x00000e85      0x289 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .debug_abbrev  0x0000110e      0x358 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .debug_abbrev  0x00001466      0x219 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .debug_abbrev  0x0000167f      0x36d C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .debug_abbrev  0x000019ec       0x24 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+
+.debug_aranges  0x00000000      0x450
+ .debug_aranges
+                0x00000000       0x20 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+ .debug_aranges
+                0x00000020       0x38 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .debug_aranges
+                0x00000058       0x60 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+ .debug_aranges
+                0x000000b8       0x20 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+ .debug_aranges
+                0x000000d8       0x28 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .debug_aranges
+                0x00000100       0x68 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .debug_aranges
+                0x00000168       0x30 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .debug_aranges
+                0x00000198       0xf0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .debug_aranges
+                0x00000288       0x88 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .debug_aranges
+                0x00000310       0x58 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .debug_aranges
+                0x00000368       0xc0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .debug_aranges
+                0x00000428       0x28 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+
+.debug_rnglists
+                0x00000000      0x5dd
+ .debug_rnglists
+                0x00000000       0x13 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+ .debug_rnglists
+                0x00000013       0x66 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .debug_rnglists
+                0x00000079       0x43 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+ .debug_rnglists
+                0x000000bc       0x1f C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+ .debug_rnglists
+                0x000000db       0x19 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .debug_rnglists
+                0x000000f4       0xec C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .debug_rnglists
+                0x000001e0      0x140 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .debug_rnglists
+                0x00000320       0xaf C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .debug_rnglists
+                0x000003cf       0xca C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .debug_rnglists
+                0x00000499       0x4c C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .debug_rnglists
+                0x000004e5       0xdf C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .debug_rnglists
+                0x000005c4       0x19 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+
+.debug_line     0x00000000     0x446f
+ .debug_line    0x00000000      0x15e C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+ .debug_line    0x0000015e      0x534 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .debug_line    0x00000692      0x194 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+ .debug_line    0x00000826      0x19d C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+ .debug_line    0x000009c3      0x28d C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .debug_line    0x00000c50      0x886 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .debug_line    0x000014d6      0xba7 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .debug_line    0x0000207d      0x63b C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .debug_line    0x000026b8      0xc99 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .debug_line    0x00003351      0x7d4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .debug_line    0x00003b25      0x8d3 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .debug_line    0x000043f8       0x77 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+
+.debug_str      0x00000000     0x1d13
+ .debug_str     0x00000000     0x1d13 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+                                0x1a3 (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+                                0x56c (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                                0x22d (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+                                0x2a2 (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+                                0x35c (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+                                0xb0f (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+                                0xc41 (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+                                0xb4b (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+                                0x6ed (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+                                0x4c7 (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+                                0xc5c (size before relaxing)
+ .debug_str     0x00001d13        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+                                 0x73 (size before relaxing)
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+                                 0x46 (size before relaxing)
+
+.debug_frame    0x00000000      0x950
+ .debug_frame   0x00000000       0x28 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczgnbZf.o
+ .debug_frame   0x00000028       0x80 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccqhL7Zr.o
+ .debug_frame   0x000000a8       0xa8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJeeJkN.o
+ .debug_frame   0x00000150       0x28 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccEx26ej.o
+ .debug_frame   0x00000178       0x30 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .debug_frame   0x000001a8       0xf4 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .debug_frame   0x0000029c       0x54 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .debug_frame   0x000002f0      0x1fc C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .debug_frame   0x000004ec      0x158 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .debug_frame   0x00000644       0xd8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .debug_frame   0x0000071c      0x178 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+ .debug_frame   0x00000894       0x2c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x000008c0       0x44 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00000904       0x20 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x00000924       0x2c C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+
+.debug_loclists
+                0x00000000     0x1aa3
+ .debug_loclists
+                0x00000000       0xeb C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccb5YgIB.o
+ .debug_loclists
+                0x000000eb      0x2a0 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccLETw4C.o
+ .debug_loclists
+                0x0000038b      0x87e C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccJ041KS.o
+ .debug_loclists
+                0x00000c09       0xe8 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccxhAPzg.o
+ .debug_loclists
+                0x00000cf1      0x378 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\cczF3dAW.o
+ .debug_loclists
+                0x00001069      0x3ad C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccwfLOkv.o
+ .debug_loclists
+                0x00001416      0x68d C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccTYx07M.o
+
+.debug_line_str
+                0x00000000      0x130
+ .debug_line_str
+                0x00000000      0x130 C:\Users\C'Y'K~1.DES\AppData\Local\Temp\ccRZkbXO.o
+                                 0x57 (size before relaxing)
+ .debug_line_str
+                0x00000130        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+                                 0xcd (size before relaxing)
+ .debug_line_str
+                0x00000130        0x0 C:/Users/c'y'k.DESKTOP-PCE8OC8/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+                                 0xd1 (size before relaxing)
